@@ -1,0 +1,16 @@
+# Deep Learning & Computer Vision
+torch
+torchvision
+facenet-pytorch
+opencv-python
+numpy
+Pillow
+
+# Interfață grafică (GUI)
+customtkinter
+
+# Antrenare și generare grafice (train_emotion.py)
+matplotlib
+pandas
+scikit-learn
+seaborn

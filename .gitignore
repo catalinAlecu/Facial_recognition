@@ -1,1 +1,8 @@
 env/
+__pycache__/
+*.py[cod]
+.vscode/
+datasets/
+weights/smoke_test_emotion.pth
+database/*
+!database/.gitkeep
